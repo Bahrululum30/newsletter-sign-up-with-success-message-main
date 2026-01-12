@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- Sign-up form start -->
+  <main class="card" role="main">
+    <div class="left">
+      <div>
+        <div class="kicker">Stay updated!</div>
+        <h1>Join 60,000+ product managers receiving monthly updates</h1>
+        <p class="lead">Product discovery and building what matters. Measuring to ensure updates are a success.</p>
+        <ul class="features">
+          <li>Product discovery and building what matters</li>
+          <li>Measuring to ensure updates are a success</li>
+          <li>And much more!</li>
+        </ul>
+      </div>
+
+      <form id="signup" novalidate>
+        <label for="email">Email address <span id="email-error" class="error tip" aria-hidden="true">Valid email required</span></label>
+        <div class="field">
+          <input id="email" type="email" name="email" placeholder="email@company.com" aria-describedby="email-error" required>
+        </div>
+        <button type="submit" class="btn-cta">Subscribe to monthly newsletter</button>
+      </form>
+
+      <div class="attribution">Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. &nbsp;Coded by <a href="#"> Bahrul Ulum</a>.</div>
+    </div>
+
+    <div class="right">
+      <picture class="illustration">
+        <source media="(min-width:720px)" srcset="./assets/images/illustration-sign-up-desktop.svg">
+        <source media="(min-width:500px)" srcset="./assets/images/illustration-sign-up-tablet.svg">
+        <img src="./assets/images/illustration-sign-up-mobile.svg" alt="Illustration showing a device and analytics cards" class="hero" loading="lazy">
+      </picture>
+    </div>
+  </main>
+
+  <!-- Sign-up form end -->
+
+  <!-- Success modal -->
+  <div class="success-modal" id="successModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div style="display:flex;align-items:center;gap:16px">
+      <div class="success-circle" aria-hidden="true">✓</div>
+      <h2>Thanks for subscribing!</h2>
+    </div>
+    <p style="margin-top:8px">A confirmation email has been sent to <strong class="success-email">you@company.com</strong>. Please open it and click the button inside to confirm your subscription.</p>
+    <div class="modal-actions"><button id="dismissModal" class="btn-cta">Dismiss message</button></div>
+  </div>
+
+  <script src="./scripts.js" defer></script>
+</body>
+</html>
